@@ -1,6 +1,7 @@
 import { CONTACT_EMAIL, SITE_URL } from './config'
 import { QuoteForm } from './components/QuoteForm'
 import { TicketSnippet } from './components/TicketSnippet'
+import { WorkflowDiagram } from './components/WorkflowDiagram'
 
 const services = [
   {
@@ -60,10 +61,9 @@ export default function App() {
 
       <main id="main">
         <section className="border-b border-rule">
-          <div className="mx-auto grid max-w-5xl gap-12 px-5 py-16 sm:px-8 sm:py-24 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-16">
+          <div className="mx-auto grid max-w-5xl items-start gap-10 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
             <div>
-              <p className="font-display text-5xl leading-none tracking-tight text-ink sm:text-6xl">otomate</p>
-              <h1 className="mt-8 max-w-xl font-display text-[1.75rem] leading-snug text-ink sm:text-[2rem]">
+              <h1 className="max-w-xl font-display text-[1.75rem] leading-snug text-ink sm:text-[2.05rem]">
                 White-label HighLevel implementation for agencies that already build their own systems.
               </h1>
               <p className="mt-5 max-w-lg text-[1.05rem] leading-relaxed">
@@ -80,13 +80,14 @@ export default function App() {
                   See a ticket example
                 </a>
               </div>
+              <div className="mt-8 max-w-lg border-t border-rule pt-5 text-sm leading-relaxed">
+                <p className="text-ink">For HighLevel agencies. Especially shops serving dental clinics, medspas, and other local businesses.</p>
+                <p className="mt-3">
+                  You own the snapshots, workflows, and AI agents. We run the recurring technical installs so your clients never see us.
+                </p>
+              </div>
             </div>
-            <aside className="border-t border-rule pt-6 text-sm leading-relaxed lg:border-t-0 lg:border-l lg:pt-0 lg:pl-10">
-              <p className="text-ink">For HighLevel agencies. Especially shops serving dental clinics, medspas, and other local businesses.</p>
-              <p className="mt-4">
-                You own the snapshots, workflows, and AI agents. We run the recurring technical installs so your clients never see us.
-              </p>
-            </aside>
+            <WorkflowDiagram />
           </div>
         </section>
 

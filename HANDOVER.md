@@ -3,7 +3,8 @@
 ## What changed (editorial redesign + real quote API)
 
 - Replaced AI-template look with a restrained editorial layout: Newsreader + Source Sans 3, ink/paper/forest accent, left-aligned sections, thin rules, service table, numbered lists
-- One visual: mock ticket → QA report snippet
+- Hero workflow diagram SVG (trigger → SMS → wait → tag); lower page keeps ticket → QA report snippet
+- Hero no longer repeats the header otomate wordmark; agency note sits under CTAs
 - Rewrote copy in plain, specific shop language
 - Quote form posts to `/api/quote` → Resend email to `NOTIFY_EMAIL`; honeypot + validation; visible fallback contact `ctrldone2019@gmail.com`
 - `vercel.json` rewrite excludes `/api/*`
