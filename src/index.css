@@ -1,19 +1,16 @@
 @import 'tailwindcss';
 
 @theme {
-  --font-display: 'Sora', ui-sans-serif, sans-serif;
-  --font-sans: 'IBM Plex Sans', ui-sans-serif, sans-serif;
+  --font-display: 'Newsreader', 'Times New Roman', serif;
+  --font-sans: 'Source Sans 3', 'Helvetica Neue', sans-serif;
 
-  --color-ink: #0a1628;
-  --color-ink-soft: #1a2d45;
-  --color-mist: #f3f7f9;
-  --color-fog: #e5eef2;
-  --color-teal: #0f766e;
-  --color-teal-bright: #14b8a6;
-  --color-teal-deep: #0d5c56;
-  --color-slate: #4a5d6e;
-  --color-slate-soft: #6b7c8c;
-  --color-line: #d4e0e6;
+  --color-ink: #121417;
+  --color-ink-muted: #3d4450;
+  --color-paper: #ffffff;
+  --color-wash: #f4f5f7;
+  --color-rule: #d8dce3;
+  --color-accent: #1f5c4d;
+  --color-accent-soft: #e7f0ed;
 }
 
 @layer base {
@@ -24,8 +21,10 @@
   body {
     margin: 0;
     font-family: var(--font-sans);
-    color: var(--color-ink);
-    background: var(--color-mist);
+    font-size: 17px;
+    line-height: 1.55;
+    color: var(--color-ink-muted);
+    background: var(--color-paper);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -35,7 +34,8 @@
   }
 
   ::selection {
-    background: color-mix(in srgb, var(--color-teal-bright) 35%, white);
+    background: var(--color-accent-soft);
+    color: var(--color-ink);
   }
 }
 
@@ -43,67 +43,10 @@
   .font-display {
     font-family: var(--font-display);
   }
-
-  .bg-atmosphere {
-    background:
-      radial-gradient(ellipse 80% 60% at 70% 10%, rgba(20, 184, 166, 0.14), transparent 55%),
-      radial-gradient(ellipse 50% 40% at 10% 80%, rgba(26, 45, 69, 0.08), transparent 50%),
-      linear-gradient(165deg, #f7fafb 0%, #eef5f7 45%, #e8f1f4 100%);
-  }
-
-  .bg-grid {
-    background-image:
-      linear-gradient(rgba(10, 22, 40, 0.04) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(10, 22, 40, 0.04) 1px, transparent 1px);
-    background-size: 48px 48px;
-  }
-
-  .animate-rise {
-    animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
-  .animate-rise-delay {
-    animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
-  }
-
-  .animate-rise-delay-2 {
-    animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
-  }
-
-  .animate-draw {
-    animation: draw-line 1.2s ease-out 0.4s both;
-  }
-}
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes draw-line {
-  from {
-    stroke-dashoffset: 240;
-  }
-  to {
-    stroke-dashoffset: 0;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  .animate-rise,
-  .animate-rise-delay,
-  .animate-rise-delay-2,
-  .animate-draw {
-    animation: none;
   }
 }

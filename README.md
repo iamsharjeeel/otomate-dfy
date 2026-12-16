@@ -32,9 +32,11 @@ npm run preview
 
 Root directory: repository root (no monorepo subfolder).
 
-## Contact email
+## Contact / quote form
 
-`CONTACT_EMAIL` in `src/config.ts` is `ctrldone2019@gmail.com`. The quote form opens a prefilled `mailto:` to that address; the same address is shown as a plain link.
+- Visible contact email: `ctrldone2019@gmail.com` (`CONTACT_EMAIL` in `src/config.ts`)
+- Form posts to `/api/quote` (Vercel Node function), which emails `NOTIFY_EMAIL` via Resend
+- Required Vercel env (Production + Preview): `RESEND_API_KEY`, `NOTIFY_EMAIL`, `FROM_EMAIL` (see `.env.example`)
 
 ## Brand notes
 
@@ -43,3 +45,4 @@ Root directory: repository root (no monorepo subfolder).
 - Footer: “A CtrlDone product” + “otomate, a CtrlDone company”
 - Sign-off: “The otomate team”
 - Link back to https://otomate.biz in the footer
+- Design: editorial (Newsreader + Source Sans 3), ink/paper/forest accent, table + ticket snippet — not card-grid marketing template

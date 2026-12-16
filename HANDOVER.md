@@ -1,28 +1,27 @@
 # Handover — otomate DFY landing
 
-## What changed
+## What changed (editorial redesign + real quote API)
 
-- Scaffolded Vite + React + TypeScript + Tailwind CSS 4 static landing page
-- Single-page DFY marketing site: hero, audience, services, how it works, engagement models, security, FAQ, quote form, footer
-- Quote form opens prefilled `mailto:` to `CONTACT_EMAIL` (`ctrldone2019@gmail.com`)
-- Subtle CtrlDone lockups in header (“by CtrlDone”) and footer (“A CtrlDone product”)
-- SEO meta + Open Graph tags; `public/og.png`, favicon
-- `vercel.json` SPA rewrite; README with Vercel build settings
+- Replaced AI-template look with a restrained editorial layout: Newsreader + Source Sans 3, ink/paper/forest accent, left-aligned sections, thin rules, service table, numbered lists
+- Hero workflow diagram SVG (trigger → SMS → wait → tag); lower page keeps ticket → QA report snippet
+- Hero no longer repeats the header otomate wordmark; agency note sits under CTAs
+- Rewrote copy in plain, specific shop language
+- Quote form posts to `/api/quote` → Resend email to `NOTIFY_EMAIL`; honeypot + validation; visible fallback contact `ctrldone2019@gmail.com`
+- `vercel.json` rewrite excludes `/api/*`
 
 ## Why
 
-Empty repo needed a deployable marketing page for otomate DFY white-label implementation services, targeting agencies, without fake social proof or unsupported compliance claims.
+Live page read as a generic AI landing; mailto form needed a real submission path on Vercel.
 
 ## Files touched
 
-- `package.json`, `vite.config.ts`, `index.html`, `vercel.json`
-- `src/App.tsx`, `src/main.tsx`, `src/index.css`, `src/config.ts`
-- `src/components/HeroVisual.tsx`, `src/components/QuoteForm.tsx`
-- `public/favicon.svg`, `public/og.png`
+- `src/App.tsx`, `src/index.css`, `src/config.ts`, `index.html`
+- `src/components/QuoteForm.tsx`, `src/components/TicketSnippet.tsx`
+- `api/quote.ts`, `vercel.json`, `.env.example`
+- Removed `src/components/HeroVisual.tsx`
 - `README.md`, `HANDOVER.md`, `CHANGELOG.md`
 
 ## Pending / needs input
 
-- Confirm production URL for canonical/OG tags (currently `https://dfy.otomate.biz/`)
-- Optional: replace `public/og.png` with a designed brand OG asset
-- Connect GitHub repo to Vercel and deploy from the PR branch or main after merge
+- Optional: custom `public/og.png`
+- Confirm custom domain if not staying on `otomate-dfy.vercel.app`
