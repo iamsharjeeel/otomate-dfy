@@ -27,3 +27,5 @@ dist-ssr
 desktop-*.png
 mobile-*.png
 .playwright-mcp/
+
+redesign-*.png
