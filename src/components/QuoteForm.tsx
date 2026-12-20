@@ -156,7 +156,7 @@ export function QuoteForm() {
         <button
           type="submit"
           disabled={status === 'loading'}
-          className="inline-flex items-center justify-center bg-accent px-5 py-3 text-[15px] font-semibold text-white hover:bg-ink disabled:cursor-wait disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          className="inline-flex items-center justify-center bg-accent px-5 py-3 text-[15px] font-semibold text-ink hover:bg-ink hover:text-white disabled:cursor-wait disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           {status === 'loading' ? 'Sending…' : 'Request a quote'}
         </button>

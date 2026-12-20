@@ -41,8 +41,10 @@ Root directory: repository root (no monorepo subfolder).
 ## Brand notes
 
 - Brand: otomate (a CtrlDone product / sub-brand)
-- Header lockup: “otomate” + subtle “by CtrlDone”
-- Footer: “A CtrlDone product” + “otomate, a CtrlDone company”
+- Logo: `public/otomate-logo.png` (exact header asset from https://otomate.biz)
+- Accent: `#2BD9B8` (otomate.biz `--color-lv2mt3oc` / CTA fill); ink `#1A2129` (otomate.biz `--color-lv2mtccz`)
+- Header lockup: logo + subtle “by CtrlDone”
+- Footer: logo + “A CtrlDone product” + “otomate, a CtrlDone company”
 - Sign-off: “The otomate team”
 - Link back to https://otomate.biz in the footer
-- Design: editorial (Newsreader + Source Sans 3), ink/paper/forest accent, table + ticket snippet — not card-grid marketing template
+- Design: editorial (Newsreader + Source Sans 3), ink/paper/teal accent, table + ticket snippet — not card-grid marketing template
