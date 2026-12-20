@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-20
+
+- Matched DFY branding to otomate.biz: exact header logo asset + accent `#2BD9B8` / ink `#1A2129`
+
 ## 2026-12-16
 
 - Hero: drop redundant otomate wordmark; two-column desktop with workflow diagram SVG; agency note under CTAs

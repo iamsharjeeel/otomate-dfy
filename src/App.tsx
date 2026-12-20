@@ -37,9 +37,9 @@ export default function App() {
       </a>
 
       <header className="border-b border-rule">
-        <div className="mx-auto flex max-w-5xl items-baseline justify-between gap-4 px-5 py-5 sm:px-8">
-          <a href="#top" id="top" className="flex items-baseline gap-2.5" aria-label="otomate, a CtrlDone product">
-            <span className="font-display text-[1.35rem] leading-none text-ink">otomate</span>
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
+          <a href="#top" id="top" className="flex items-center gap-2.5" aria-label="otomate, a CtrlDone product">
+            <img src="/otomate-logo.png" alt="otomate" className="h-7 w-auto sm:h-8" width={152} height={32} />
             <span className="text-[11px] tracking-wide text-ink-muted">by CtrlDone</span>
           </a>
           <nav className="hidden gap-6 text-sm text-ink-muted sm:flex" aria-label="Primary">
@@ -53,7 +53,7 @@ export default function App() {
               Quote
             </a>
           </nav>
-          <a href="#quote" className="text-sm font-semibold text-accent hover:text-ink">
+          <a href="#quote" className="text-sm font-semibold text-ink hover:text-accent">
             Request a quote
           </a>
         </div>
@@ -72,7 +72,7 @@ export default function App() {
               <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
                 <a
                   href="#quote"
-                  className="inline-flex bg-accent px-5 py-3 text-[15px] font-semibold text-white hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="inline-flex bg-accent px-5 py-3 text-[15px] font-semibold text-ink hover:bg-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
                   Request a quote
                 </a>
@@ -222,8 +222,8 @@ export default function App() {
       <footer className="bg-ink text-white">
         <div className="mx-auto flex max-w-5xl flex-col gap-6 px-5 py-10 sm:flex-row sm:items-end sm:justify-between sm:px-8">
           <div>
-            <div className="flex items-baseline gap-2.5">
-              <p className="font-display text-xl">otomate</p>
+            <div className="flex items-center gap-2.5">
+              <img src="/otomate-logo.png" alt="otomate" className="h-7 w-auto" width={133} height={28} />
               <p className="text-[11px] tracking-wide text-white/55">A CtrlDone product</p>
             </div>
             <p className="mt-2 text-sm text-white/55">otomate, a CtrlDone company</p>
